@@ -1,6 +1,6 @@
 # Olá, eu sou o Luiz Henrique 👋
 
-🎓 Estudante do Senac no curso Técnico em Desenvolvimento de Sistemas  
+🎓 Estudante de Engenharia de Software  
 💻 Desenvolvedor Full Stack focado em Spring Boot e React  
 📚 Sempre buscando evoluir e construir projetos práticos
 
